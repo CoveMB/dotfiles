@@ -89,6 +89,8 @@ When authoring or updating skills, keep discovery descriptions to task triggers 
 
 - During implementation, run the smallest relevant deterministic checks; run the full relevant suite once after the coherent batch. Never repeat successful checks on unchanged tested inputs, including relevant committed, staged, unstaged, untracked, generated, configuration, fixture, and dependency inputs. Repeat expensive, nondeterministic, live-model, visual, network, or external evaluations only when relevant inputs or tested behavior change.
 
+- For authorized PR work, open the ready PR once target-required prepublication checks and local reviews pass, material findings are resolved, and the reviewed commit and automatic effects are covered by the grant. Run independent remaining checks concurrently when inputs and capacity permit. Require all target-selected evidence on the final comparison before acceptance. Preserve stricter target ordering.
+
 - Do not claim static checks prove runtime/model behavior, visual quality, accessibility, translation quality, production safety, or unexercised properties. Passing tests are evidence, not independent proof of merge readiness.
 
 - Prioritize merge readiness over perfection and done over remaining changes that are low-impact, speculative, or not worth the churn. Verify findings against current code/artifacts before recommending remediation. Report only material findings with concrete evidence, meaningful impact, and benefit clearly outweighing churn/regression risk. Do not invent issues or elevate minor preferences. With no material findings, say: “No material improvements recommended.”
